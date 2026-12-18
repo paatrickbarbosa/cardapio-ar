@@ -15,6 +15,13 @@
       "descricao": "Modelo eixo.",
       "categoria": "Testes",
       "modelo": "modelos/peca4.glb"
+    },
+     {
+      "id": "sorvete",
+      "nome": "sorvete",
+      "descricao": "Sorvete",
+      "categoria": "Sorvte",
+      "modelo": "modelos/sorvete.glb"
     }
   ]
 }
