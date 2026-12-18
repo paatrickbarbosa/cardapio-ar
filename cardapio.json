@@ -1,20 +1,20 @@
 {
-  "restaurante": "PEcas Demonstração",
+  "restaurante": "Demonstração",
   "subtitulo": "Toque em um  e veja ele na sua mesa, em tamanho real",
   "pratos": [
     {
-      "id": "peca-01",
-      "nome": "Peca 01",
-      "descricao": "Modelo peca 01.",
-      "categoria": "Entradas",
-      "modelo": "modelos/peca1.glb"
+      "id": "Abacate",
+      "nome": "Abacate",
+      "descricao": "Abacate",
+      "categoria": "Abacate",
+      "modelo": "modelos/abacate.glb"
     },
     {
-      "id": "eixo",
-      "nome": "Eixo",
-      "descricao": "Modelo eixo.",
-      "categoria": "Testes",
-      "modelo": "modelos/peca4.glb"
+      "id": "Nachos",
+      "nome": "Nachos",
+      "descricao": "Nachos.",
+      "categoria": "Nachos",
+      "modelo": "modelos/nachos.glb"
     },
      {
       "id": "sorvete",
